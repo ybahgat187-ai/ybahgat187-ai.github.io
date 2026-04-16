@@ -1,0 +1,77 @@
+.contanier{
+    width:1200px;
+    margin:auto
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.navbar .links li {
+    display: inline-block;
+    padding: 17px 20px;
+    text-transform: uppercase;
+
+}
+.navbar .links li a{
+    color:#fff;
+    text-decoration: none;
+    
+}
+.navbar .links li a:hover {
+    color:#1abc9c;
+
+}
+
+.navbar .links li:hover a{
+
+    border-bottom: 2px solid #1abc9c;
+}
+.navbar{
+    font-size: 20px;
+    
+    height:0;
+    color: aliceblue;
+    
+}
+.navbar .brand{
+    float: left;
+    width: 40%;
+    color: #f0e4c9;
+}
+.navbar .links{
+    float: left;
+    width: 60%;
+    margin-top: 25px;
+}
+
+
+.header1{
+
+    width: 100%;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(7275.jpg);
+}
+table{
+
+    margin-top: 200px;
+    width: 100%;
+    border-spacing:0px;
+}
+.table td{
+    padding: 15px;
+    background-color: #eee;
+    border: 3px solid#e4caca;
+}
+.table thead tr{
+    background-color: black;
+    color:#fff;
+    font-weight: bold;
+    text-align: center;
+}
+.table .tm{
+    font-size: 40px;
+    margin-bottom: 40px;
+}

@@ -1,0 +1,94 @@
+.header{
+
+    width: 100%;
+    background-image: url(7275.jpg);
+}
+* {
+    -webkit-box-sizing: border-box;
+}
+.contanier{
+    width:1200px;
+    margin:auto
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.navbar .links li {
+    display: inline-block;
+    padding: 17px 20px;
+    text-transform: uppercase;
+
+}
+.navbar .links li a{
+    color:#fff;
+    text-decoration: none;
+    
+}
+.navbar .links li a:hover {
+    color:#1abc9c;
+
+}
+
+.navbar .links li:hover a{
+
+    border-bottom: 2px solid #1abc9c;
+}
+.navbar{
+    font-size: 20px;
+    
+    height:0;
+    color: aliceblue;
+    
+}
+.navbar .brand{
+    float: left;
+    width: 40%;
+    color: #f0e4c9;
+}
+.navbar .links{
+    float: left;
+    width: 60%;
+    margin-top: 25px;
+}
+.clearfix{
+    clear:both;
+}
+.hero{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    color: aliceblue;
+    
+}
+.hero h1{
+    font-size: 50px;
+    margin-top: 15px;
+    color:#ccc
+}
+.hero h1 span{
+    color:#1abc9c
+}
+.hero p{
+    font-size: 30px;
+    margin-top: 10px;
+    color: rgb(201, 201, 201);
+}
+.add{
+    height: 2000px;
+}
+.navbar .links li a{
+    color:#fff;
+    text-decoration: none;
+    
+}
+
+
+
+
+
